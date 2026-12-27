@@ -1,0 +1,7 @@
+# 僅允許混淆後之二進位檔案與基本說明上傳，避免誤推原稿或設定檔
+*
+!.gitignore
+!README.md
+!idx.bin
+!s*/
+!s*/c*.bin
